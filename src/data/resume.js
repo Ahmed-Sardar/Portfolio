@@ -23,17 +23,17 @@ export const skillGroups = [
   {
     title: "Backend",
     accent: "mint",
-    skills: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
+    skills: ["Node.js", "Express.js", "REST APIs", "JWT Authentication", "NestJS", "TypeScript", "Java", "Python"],
   },
   {
     title: "Databases",
     accent: "lav",
-    skills: ["MongoDB", "MySQL"],
+    skills: ["MongoDB", "MySQL", "PostgreSQL"],
   },
   {
     title: "Tools",
     accent: "peach",
-    skills: ["Git", "GitHub", "Postman"],
+    skills: ["Git", "GitHub", "Postman", "Render", "Vercel"],
   },
 ];
 
