@@ -38,7 +38,7 @@ export const skillGroups = [
 ];
 
 export const experience = {
-  role: "Full Stack Developer Intern",
+  role: "Full Stack Developer ",
   company: "Datavalley.ai",
   period: "August 2025 – Present",
   location: "Hyderabad, India",

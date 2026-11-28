@@ -3,7 +3,7 @@ export const RESUME_CONTEXT = `Name: Ahmed Sardar
 Role: Full Stack Developer (MERN)
 Location: Hyderabad, India
 Email: sardar.ahmed51103@gmail.com
-Experience: Full Stack Developer Intern at Datavalley.ai, August 2025 – Present. Builds full-stack MERN applications end to end (React frontends, Express REST APIs, MongoDB data models), develops authentication/CRUD features, integrates REST APIs, works in Git-based team workflows.
+Experience: Full Stack Developer at Datavalley.ai, August 2025 – Present. Builds full-stack MERN applications end to end (React frontends, Express REST APIs, MongoDB data models), develops authentication/CRUD features, integrates REST APIs, works in Git-based team workflows.
 Education: Bachelor of Technology, All Saints College of Technology, 2021–2025, CGPA 7.61.
 Skills: React, JavaScript ES6+, HTML5, CSS3, Tailwind CSS, Bootstrap, Redux, Node.js, Express.js, REST APIs, JWT authentication, MongoDB, MySQL, Git, GitHub, Postman.
 Projects:
